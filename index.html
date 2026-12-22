@@ -1,0 +1,77 @@
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud Static Site | Hosted on Amazon S3</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">Cloud<span>S3</span></a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#status">Status</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="badge">Live on Amazon S3</span>
+        <h1>Fast, Scalable Static Website Hosting</h1>
+        <p>
+          Deployed directly from an Amazon S3 bucket with public read bucket
+          policies, custom error handling, and zero server management.
+        </p>
+        <div class="hero-actions">
+          <button id="checkBtn" class="btn btn-primary">Test JS Interaction</button>
+          <a href="non-existent-page.html" class="btn btn-secondary">Test 404 Error Page</a>
+        </div>
+        <p id="statusMsg" class="status-msg" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>What Powers This Site</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Amazon S3 Storage</h3>
+            <p>Stores HTML, CSS, JavaScript, and image objects with high durability and availability.</p>
+          </article>
+          <article class="card">
+            <h3>Static Website Endpoint</h3>
+            <p>Serves <code>index.html</code> as the entry point and routes broken links to <code>error.html</code>.</p>
+          </article>
+          <article class="card">
+            <h3>Bucket Policy Security</h3>
+            <p>Configured with least-privilege public read access strictly for <code>s3:GetObject</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section alt-bg">
+      <div class="container">
+        <h2>Project Details</h2>
+        <p>
+          This page demonstrates Week 1 Cloud Storage Foundations: creating a
+          globally unique S3 bucket, uploading web assets, enabling static
+          website hosting, and verifying public access via the AWS endpoint URL.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="status" class="footer">
+    <div class="container">
+      <p>Hosted on AWS S3 &bull; Built with HTML5, CSS3 &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
